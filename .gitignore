@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Streamlit
+.streamlit/
+
+# Data and Output
+data/
+*.pdf
+
+# Environment
+.env
+venv/
+.venv/
+env/
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
